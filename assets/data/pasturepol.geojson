@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "name": "Demo Pasture" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.8000, 43.2000],
+            [76.9000, 43.2000],
+            [76.9000, 43.3000],
+            [76.8000, 43.3000],
+            [76.8000, 43.2000]
+          ]
+        ]
+      }
+    }
+  ]
+}
